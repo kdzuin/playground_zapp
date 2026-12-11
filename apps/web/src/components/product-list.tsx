@@ -2,13 +2,7 @@
 
 import { formatCurrency } from "@zapp/utils";
 import { useEffect, useState } from "react";
-import {
-	Card,
-	CardContent,
-	CardDescription,
-	CardHeader,
-	CardTitle,
-} from "@/components/ui/card";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 interface Product {
 	id: number;
@@ -49,18 +43,12 @@ export function ProductList() {
 					</CardHeader>
 					<CardContent>
 						<div className="flex items-center justify-between">
-							<span className="text-2xl font-bold">
-								{formatCurrency(product.price)}
-							</span>
+							<span className="text-2xl font-bold">{formatCurrency(product.price)}</span>
 							{product.discount_percent > 0 && (
-								<span className="text-sm text-destructive">
-									-{product.discount_percent}%
-								</span>
+								<span className="text-sm text-destructive">-{product.discount_percent}%</span>
 							)}
 						</div>
-						<p className="mt-2 text-sm text-muted-foreground">
-							{product.description}
-						</p>
+						<p className="mt-2 text-sm text-muted-foreground">{product.description}</p>
 						<div className="mt-3 flex items-center gap-2 text-sm">
 							<span>{product.in_stock ? "In Stock" : "Out of Stock"}</span>
 							<span>·</span>

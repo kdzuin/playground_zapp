@@ -32,8 +32,6 @@ export class ProductsService {
 				data.brand || null,
 			],
 		);
-		return this.db.get("SELECT * FROM products WHERE id = ?", [
-			result.lastInsertRowid,
-		]);
+		return this.db.get("SELECT * FROM products WHERE id = ?", [result.lastInsertRowid]);
 	}
 }
