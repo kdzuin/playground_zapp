@@ -1,4 +1,5 @@
 import { Body, Controller, Get, Param, Post } from "@nestjs/common";
+import type { CreateUserInput } from "@zapp/types";
 import { UsersService } from "./users.service";
 
 @Controller("users")
@@ -16,7 +17,7 @@ export class UsersController {
 	}
 
 	@Post()
-	create(@Body() body: { name: string; email: string; phone?: string }) {
+	create(@Body() body: CreateUserInput) {
 		return this.usersService.create(body);
 	}
 }

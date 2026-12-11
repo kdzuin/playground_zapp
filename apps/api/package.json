@@ -16,6 +16,7 @@
 		"@nestjs/common": "11.1.18",
 		"@nestjs/core": "11.1.18",
 		"@nestjs/platform-express": "11.1.18",
+		"@zapp/types": "workspace:*",
 		"@zapp/utils": "workspace:*",
 		"better-sqlite3": "12.9.0",
 		"reflect-metadata": "0.2.2",

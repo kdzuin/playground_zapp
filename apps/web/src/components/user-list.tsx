@@ -1,5 +1,6 @@
 "use client";
 
+import type { User } from "@zapp/types";
 import { formatDate } from "@zapp/utils";
 import { useEffect, useState } from "react";
 import {
@@ -10,26 +11,17 @@ import {
 	TableHeader,
 	TableRow,
 } from "@/components/ui/table";
-
-interface User {
-	id: number;
-	name: string;
-	email: string;
-	phone: string | null;
-	role: string;
-	is_active: number;
-	created_at: string;
-}
+import { toUserTableRow, type UserTableRow } from "@/lib/projections";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4992";
 
 export function UserList() {
-	const [users, setUsers] = useState<User[]>([]);
+	const [users, setUsers] = useState<UserTableRow[]>([]);
 
 	useEffect(() => {
 		fetch(`${API_URL}/users`)
 			.then((res) => res.json())
-			.then(setUsers)
+			.then((rows: User[]) => setUsers(rows.map(toUserTableRow)))
 			.catch(console.error);
 	}, []);
 
@@ -54,8 +46,8 @@ export function UserList() {
 						<TableCell>{user.email}</TableCell>
 						<TableCell>{user.phone || "—"}</TableCell>
 						<TableCell>{user.role}</TableCell>
-						<TableCell>{user.is_active ? "Yes" : "No"}</TableCell>
-						<TableCell>{formatDate(user.created_at)}</TableCell>
+						<TableCell>{user.isActive ? "Yes" : "No"}</TableCell>
+						<TableCell>{formatDate(user.createdAt)}</TableCell>
 					</TableRow>
 				))}
 			</TableBody>

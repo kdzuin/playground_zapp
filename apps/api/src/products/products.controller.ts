@@ -1,4 +1,5 @@
 import { Body, Controller, Get, Param, Post } from "@nestjs/common";
+import type { CreateProductInput } from "@zapp/types";
 import { ProductsService } from "./products.service";
 
 @Controller("products")
@@ -16,17 +17,7 @@ export class ProductsController {
 	}
 
 	@Post()
-	create(
-		@Body()
-		body: {
-			name: string;
-			description?: string;
-			price: number;
-			sku: string;
-			category: string;
-			brand?: string;
-		},
-	) {
+	create(@Body() body: CreateProductInput) {
 		return this.productsService.create(body);
 	}
 }
