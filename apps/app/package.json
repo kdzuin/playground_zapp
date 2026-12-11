@@ -14,21 +14,24 @@
 		"check": "tsc --noEmit"
 	},
 	"dependencies": {
+		"@expo/metro-runtime": "~55.0.12",
 		"@tamagui/config": "2.0.0-rc.39",
 		"@zapp/utils": "workspace:*",
-		"expo": "55.0.14",
-		"expo-router": "55.0.12",
-		"expo-status-bar": "55.0.5",
-		"react": "19.2.5",
-		"react-native": "0.85.0",
-		"react-native-safe-area-context": "5.7.0",
-		"react-native-screens": "4.24.0",
+		"expo": "55.0.32",
+		"expo-router": "55.0.18",
+		"expo-status-bar": "55.0.6",
+		"react": "19.2.0",
+		"react-dom": "19.2.0",
+		"react-native": "0.83.10",
+		"react-native-safe-area-context": "5.6.2",
+		"react-native-screens": "4.23.0",
+		"react-native-web": "^0.21.4",
 		"tamagui": "2.0.0-rc.39"
 	},
 	"devDependencies": {
 		"@types/react": "19.2.14",
 		"@zapp/typescript-config": "workspace:*",
-		"typescript": "6.0.2",
+		"typescript": "5.9.3",
 		"vitest": "4.1.4"
 	}
 }
