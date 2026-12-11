@@ -6,11 +6,7 @@ export const metadata: Metadata = {
 	description: "Zapp interview project",
 };
 
-export default function RootLayout({
-	children,
-}: {
-	children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
 	return (
 		<html lang="en">
 			<body className="min-h-screen antialiased">
@@ -22,10 +18,7 @@ export default function RootLayout({
 						<a href="/users" className="text-muted-foreground hover:text-foreground">
 							Users
 						</a>
-						<a
-							href="/products"
-							className="text-muted-foreground hover:text-foreground"
-						>
+						<a href="/products" className="text-muted-foreground hover:text-foreground">
 							Products
 						</a>
 					</nav>

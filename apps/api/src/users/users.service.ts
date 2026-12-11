@@ -14,12 +14,11 @@ export class UsersService {
 	}
 
 	create(data: { name: string; email: string; phone?: string }) {
-		const result = this.db.run(
-			"INSERT INTO users (name, email, phone) VALUES (?, ?, ?)",
-			[data.name, data.email, data.phone || null],
-		);
-		return this.db.get("SELECT * FROM users WHERE id = ?", [
-			result.lastInsertRowid,
+		const result = this.db.run("INSERT INTO users (name, email, phone) VALUES (?, ?, ?)", [
+			data.name,
+			data.email,
+			data.phone || null,
 		]);
+		return this.db.get("SELECT * FROM users WHERE id = ?", [result.lastInsertRowid]);
 	}
 }

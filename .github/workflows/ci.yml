@@ -22,7 +22,11 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - run: pnpm exec biome ci .
+
       - run: pnpm lint
+
+      - run: pnpm check
 
       - run: pnpm build
 
