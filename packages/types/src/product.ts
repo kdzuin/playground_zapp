@@ -6,7 +6,7 @@ export interface Product {
 	id: number;
 	name: string;
 	description: string | null;
-	/** Integer minor units (e.g. pence). */
+	/** Base price in minor units (cents). */
 	price: number;
 	sku: string;
 	category: string;
