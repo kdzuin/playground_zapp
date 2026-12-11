@@ -14,7 +14,9 @@
 		},
 		"lint": {},
 		"format": {},
-		"check": {},
+		"check": {
+			"dependsOn": ["^build"]
+		},
 		"seed": {
 			"cache": false
 		},

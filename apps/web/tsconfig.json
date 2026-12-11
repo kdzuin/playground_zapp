@@ -1,7 +1,6 @@
 {
 	"extends": "@zapp/typescript-config/nextjs",
 	"compilerOptions": {
-		"baseUrl": ".",
 		"paths": {
 			"@/*": ["./src/*"]
 		}

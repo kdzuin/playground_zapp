@@ -32,7 +32,7 @@ export default function ProductsScreen() {
 				keyExtractor={(item) => String(item.id)}
 				ItemSeparatorComponent={() => <Separator marginVertical="$2" />}
 				renderItem={({ item }) => (
-					<Card padded>
+					<Card padding="$4">
 						<H4>{item.name}</H4>
 						<XStack gap="$2" alignItems="center">
 							<Text fontSize="$6" fontWeight="bold">
