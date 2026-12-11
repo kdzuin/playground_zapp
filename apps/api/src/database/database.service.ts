@@ -39,7 +39,6 @@ export class DatabaseService implements OnModuleInit {
 				weight REAL,
 				rating REAL DEFAULT 0,
 				review_count INTEGER DEFAULT 0,
-				in_stock INTEGER DEFAULT 1,
 				stock_quantity INTEGER DEFAULT 0,
 				discount_percent INTEGER DEFAULT 0,
 				tags TEXT,

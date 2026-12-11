@@ -1,4 +1,5 @@
 import type { Product, User } from "@zapp/types";
+import { isAvailable } from "@zapp/utils";
 
 /**
  * Consumer-specific shapes for the web app. Each transformer picks only what
@@ -37,7 +38,7 @@ export interface ProductCard {
 	category: string;
 	brand: string | null;
 	discountPercent: number;
-	inStock: boolean;
+	available: boolean;
 }
 
 export function toProductCard(product: Product): ProductCard {
@@ -50,6 +51,6 @@ export function toProductCard(product: Product): ProductCard {
 		category: product.category,
 		brand: product.brand,
 		discountPercent: product.discount_percent,
-		inStock: product.in_stock === 1,
+		available: isAvailable(product),
 	};
 }

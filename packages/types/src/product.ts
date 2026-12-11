@@ -16,7 +16,6 @@ export interface Product {
 	weight: number | null;
 	rating: number;
 	review_count: number;
-	in_stock: 0 | 1;
 	stock_quantity: number;
 	discount_percent: number;
 	/** Raw TEXT column; not parsed. */

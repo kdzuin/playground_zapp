@@ -39,8 +39,8 @@ export default function ProductsScreen() {
 								{item.description}
 							</Paragraph>
 						)}
-						<Text fontSize="$2" marginTop="$2" color={item.inStock ? "$green10" : "$red10"}>
-							{item.inStock ? "In Stock" : "Out of Stock"}
+						<Text fontSize="$2" marginTop="$2" color={item.available ? "$green10" : "$red10"}>
+							{item.available ? "Available" : "Unavailable"}
 						</Text>
 					</Card>
 				)}

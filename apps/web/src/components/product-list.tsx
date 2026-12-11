@@ -37,7 +37,7 @@ export function ProductList() {
 						</div>
 						<p className="mt-2 text-sm text-muted-foreground">{product.description}</p>
 						<div className="mt-3 flex items-center gap-2 text-sm">
-							<span>{product.inStock ? "In Stock" : "Out of Stock"}</span>
+							<span>{product.available ? "Available" : "Unavailable"}</span>
 							<span>·</span>
 							<span>SKU: {product.sku}</span>
 						</div>
