@@ -1,27 +1,19 @@
+import type { Product } from "@zapp/types";
 import { formatCurrency } from "@zapp/utils";
 import { useEffect, useState } from "react";
 import { FlatList } from "react-native";
 import { Card, H4, Paragraph, Separator, Text, XStack, YStack } from "tamagui";
-
-interface Product {
-	id: number;
-	name: string;
-	description: string | null;
-	price: number;
-	category: string;
-	brand: string | null;
-	in_stock: number;
-}
+import { type ProductListItem, toProductListItem } from "@/lib/projections";
 
 const API_URL = process.env.EXPO_PUBLIC_API_URL || "http://localhost:4992";
 
 export default function ProductsScreen() {
-	const [products, setProducts] = useState<Product[]>([]);
+	const [products, setProducts] = useState<ProductListItem[]>([]);
 
 	useEffect(() => {
 		fetch(`${API_URL}/products`)
 			.then((res) => res.json())
-			.then(setProducts)
+			.then((rows: Product[]) => setProducts(rows.map(toProductListItem)))
 			.catch(console.error);
 	}, []);
 
@@ -47,8 +39,8 @@ export default function ProductsScreen() {
 								{item.description}
 							</Paragraph>
 						)}
-						<Text fontSize="$2" marginTop="$2" color={item.in_stock ? "$green10" : "$red10"}>
-							{item.in_stock ? "In Stock" : "Out of Stock"}
+						<Text fontSize="$2" marginTop="$2" color={item.available ? "$green10" : "$red10"}>
+							{item.available ? "Available" : "Unavailable"}
 						</Text>
 					</Card>
 				)}

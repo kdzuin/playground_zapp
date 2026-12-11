@@ -16,6 +16,7 @@
 	"dependencies": {
 		"@expo/metro-runtime": "~55.0.12",
 		"@tamagui/config": "2.0.0-rc.39",
+		"@zapp/types": "workspace:*",
 		"@zapp/utils": "workspace:*",
 		"expo": "55.0.32",
 		"expo-router": "55.0.18",

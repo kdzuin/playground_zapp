@@ -26,6 +26,9 @@ importers:
       '@nestjs/platform-express':
         specifier: 11.1.18
         version: 11.1.18(@nestjs/common@11.1.18(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.1.18)
+      '@zapp/types':
+        specifier: workspace:*
+        version: link:../../packages/types
       '@zapp/utils':
         specifier: workspace:*
         version: link:../../packages/utils
@@ -69,6 +72,9 @@ importers:
       '@tamagui/config':
         specifier: 2.0.0-rc.39
         version: 2.0.0-rc.39(react-dom@19.2.0(react@19.2.0))(react-native-reanimated@4.3.0(react-native-worklets@0.8.1(@babel/core@7.29.0)(@react-native/metro-config@0.85.0(@babel/core@7.29.0))(react-native@0.83.10(@babel/core@7.29.0)(@react-native/metro-config@0.85.0(@babel/core@7.29.0))(@types/react@19.2.14)(react@19.2.0))(react@19.2.0))(react-native@0.83.10(@babel/core@7.29.0)(@react-native/metro-config@0.85.0(@babel/core@7.29.0))(@types/react@19.2.14)(react@19.2.0))(react@19.2.0))(react-native-safe-area-context@5.6.2(react-native@0.83.10(@babel/core@7.29.0)(@react-native/metro-config@0.85.0(@babel/core@7.29.0))(@types/react@19.2.14)(react@19.2.0))(react@19.2.0))(react-native@0.83.10(@babel/core@7.29.0)(@react-native/metro-config@0.85.0(@babel/core@7.29.0))(@types/react@19.2.14)(react@19.2.0))(react@19.2.0)(sf-symbols-typescript@2.2.0)
+      '@zapp/types':
+        specifier: workspace:*
+        version: link:../../packages/types
       '@zapp/utils':
         specifier: workspace:*
         version: link:../../packages/utils
@@ -149,6 +155,9 @@ importers:
       '@radix-ui/react-slot':
         specifier: 1.2.4
         version: 1.2.4(@types/react@19.2.14)(react@19.2.5)
+      '@zapp/types':
+        specifier: workspace:*
+        version: link:../../packages/types
       '@zapp/utils':
         specifier: workspace:*
         version: link:../../packages/utils
@@ -213,6 +222,15 @@ importers:
       vitest:
         specifier: 4.1.4
         version: 4.1.4(@types/node@25.6.0)(jsdom@29.0.2)(vite@8.0.8(@types/node@25.6.0)(esbuild@0.27.7)(jiti@2.6.1)(terser@5.46.1)(tsx@4.21.0)(yaml@2.8.3))
+
+  packages/types:
+    devDependencies:
+      '@zapp/typescript-config':
+        specifier: workspace:*
+        version: link:../typescript-config
+      typescript:
+        specifier: 6.0.2
+        version: 6.0.2
 
   packages/typescript-config: {}
 
@@ -17190,7 +17208,7 @@ snapshots:
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.4
-      postcss: 8.5.9
+      postcss: 8.5.34
       rolldown: 1.0.0-rc.15
       tinyglobby: 0.2.16
     optionalDependencies:
@@ -17206,7 +17224,7 @@ snapshots:
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.4
-      postcss: 8.5.9
+      postcss: 8.5.34
       rolldown: 1.0.0-rc.15
       tinyglobby: 0.2.16
     optionalDependencies:
